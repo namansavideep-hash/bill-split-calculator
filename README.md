@@ -11,4 +11,4 @@ total_amount = bill_amount + tip_amount
 amount_per_person = total_amount / num_people
 
 print(f"Total (including tip): ${total_amount}")
-print(f"Each person pays: ${amount_per_person}")
+print(f"Each person pays: ${amount_per_person}")  
